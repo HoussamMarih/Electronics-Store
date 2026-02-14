@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELECTRO_ | Login</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/pages/auth.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span>ELECTRO_</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="auth-container card">
+        <h2 class="auth-title">Welcome Back</h2>
+        <p class="auth-subtitle">Sign in to access your account</p>
+
+        <form class="auth-form">
+            <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-input" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" id="password" class="form-input" placeholder="Enter your password" required>
+            </div>
+
+            <p id="message" style="margin-bottom: 1rem; font-size: 0.9rem; min-height: 1.5em; text-align: center;"></p>
+
+            <button id="loginBtn" class="btn btn-primary" style="width: 100%;">Sign In</button>
+
+            <div class="form-footer">
+                Don't have an account? <a href="signup.html">Create one</a>
+            </div>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo" style="color: white; margin-bottom: 0;">
+                        <span>ELECTRO_</span>
+                    </a>
+                    <p class="footer-description">Your premium destination for the latest technology. Empowering your
+                        digital life with the next generation of tech.</p>
+                </div>
+                <div>
+                    <h4>Shop</h4>
+                    <a href="shop.html" class="footer-link">All Products</a>
+                    <a href="shop.html" class="footer-link">New Arrivals</a>
+                    <a href="shop.html" class="footer-link">Featured Gadgets</a>
+                </div>
+                <div>
+                    <h4>Account</h4>
+                    <a href="login.html" class="footer-link">Customer Log In</a>
+                    <a href="signup.html" class="footer-link">Create Account</a>
+                    <a href="cart.html" class="footer-link">View Cart</a>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <a href="#" class="footer-link">Help Center</a>
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 ELECTRO_. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../controller/login.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELECTRO_ | Checkout</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/pages/checkout.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span>ELECTRO_</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <!-- Links injected by JS -->
+            </div>
+        </div>
+    </nav>
+
+    <div class="container checkout-layout" style="margin-top: 3rem; margin-bottom: 5rem;">
+
+        <!-- Checkout Form -->
+        <main>
+            <div class="checkout-section-card">
+                <h2 class="checkout-section-title">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    Shipping Information
+                </h2>
+                <form id="checkoutForm" class="checkout-grid">
+                    <div class="form-group full-width">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-input" id="fullName" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-input" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" class="form-input" id="phone" placeholder="+212 6XX XXX XXX" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label class="form-label">Shipping Address</label>
+                        <input type="text" class="form-input" id="address" placeholder="123 Luxury Ave, Casablanca"
+                            required>
+                    </div>
+                </form>
+            </div>
+
+            <div class="checkout-section-card">
+                <h2 class="checkout-section-title">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                        <line x1="1" y1="10" x2="23" y2="10"></line>
+                    </svg>
+                    Payment Method
+                </h2>
+                <div class="payment-methods">
+                    <div class="payment-method">
+                        <input type="radio" name="payment" id="card" checked>
+                        <label for="card">Credit / Debit Card</label>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/2560px-Visa_Inc._logo.svg.png"
+                            alt="Visa" style="height: 15px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/1280px-Mastercard-logo.svg.png"
+                            alt="Mastercard" style="height: 20px;">
+                    </div>
+                    <div class="payment-method">
+                        <input type="radio" name="payment" id="cod">
+                        <label for="cod">Cash on Delivery</label>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Order Summary -->
+        <aside class="checkout-summary">
+            <div class="checkout-section-card">
+                <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1.5rem;">Order Summary</h3>
+                <div class="summary-items" id="summaryItems">
+                    <!-- Items injected by JS -->
+                </div>
+
+                <div class="summary-row" style="margin-bottom: 0.5rem;">
+                    <span>Subtotal</span>
+                    <span id="subtotal">0.00 DH</span>
+                </div>
+                <div class="summary-row" style="margin-bottom: 1rem; color: var(--text-light);">
+                    <span>Shipping</span>
+                    <span>Calculated at next step</span>
+                </div>
+
+                <div class="summary-total summary-row"
+                    style="border-top: 1px solid var(--border-color); padding-top: 1rem; margin-top: 1rem; font-weight: 700; color: var(--text-main); font-size: 1.25rem;">
+                    <span>Total</span>
+                    <span id="total">0.00 DH</span>
+                </div>
+
+                <button class="btn btn-primary checkout-btn" id="placeOrderBtn" style="width: 100%; margin-top: 2rem;">
+                    Place Order
+                </button>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo" style="color: white; margin-bottom: 0;">
+                        <span>ELECTRO_</span>
+                    </a>
+                    <p class="footer-description">Secure checkout for premium electronics. Elevating your digital life
+                        with ELECTRO_.</p>
+                </div>
+                <div>
+                    <h4>Shop</h4>
+                    <a href="shop.html" class="footer-link">All Products</a>
+                    <a href="shop.html" class="footer-link">New Arrivals</a>
+                    <a href="shop.html" class="footer-link">Featured Gadgets</a>
+                </div>
+                <div>
+                    <h4>Account</h4>
+                    <a href="profile.html" class="footer-link">My Profile</a>
+                    <a href="cart.html" class="footer-link">My Cart</a>
+                    <a href="shop.html" class="footer-link">Continue Shopping</a>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <a href="#" class="footer-link">Payment Methods</a>
+                    <a href="#" class="footer-link">Shipping Policy</a>
+                    <a href="#" class="footer-link">Return Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 ELECTRO_. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <div id="toastContainer" class="toast-container"></div>
+    <script src="../controller/checkout.js"></script>
+</body>
+
+</html>
